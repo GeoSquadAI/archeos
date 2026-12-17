@@ -1,10 +1,19 @@
 <!DOCTYPE html>
+<!--
+  ARcheos — GeoSquad AI
+  Logo Assets Note:
+  - HDLogoWhite.png (primary white logo for dark Aegean Twilight surfaces) is referenced directly.
+  - HDLogo.jpg (dark gradient variant for light surfaces) is available for light-mode/print usage.
+  Place HDLogoWhite.png (and HDLogo.jpg if needed) in the same folder as this HTML file.
+  Each logo <img> includes a faithful inline SVG fallback for standalone single-file previews.
+-->
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ARcheos — Walk Through Ancient Greece. Talk to History. | GeoSquad AI</title>
   <meta name="description" content="Bring ancient Greek heritage to life through Augmented Reality and Conversational AI with ARcheos by GeoSquad AI." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='18' fill='%23030816'/%3E%3Cpath d='M22 38 C12 38 7 46 7 56 C7 66 14 72 23 72 C28 72 32 70 34 67 C29 63 28 57 30 50 C31 45 29 38 22 38 Z' fill='%23FFFFFF'/%3E%3Crect x='34' y='9' width='22' height='63' rx='11' transform='rotate(-18 45 40)' fill='%23FFFFFF'/%3E%3C/svg%3E" />
 
   <!-- Google Fonts: Cinzel (Neo-Classical Display), Plus Jakarta Sans (Modern UI), JetBrains Mono (AR Telemetry) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -322,26 +331,24 @@
          ========================================================= -->
     <header class="fixed top-3 left-0 right-0 z-40 px-4 sm:px-6">
       <div class="max-w-7xl mx-auto rounded-2xl glass-nav px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
-        <!-- Brand Mark: Custom Inline SVG (Ionic Column + AR Reticle) -->
+        <!-- Brand Mark: Uploaded ARcheos Logo (HDLogoWhite.png) with Faithful SVG Fallback -->
         <a href="#hero" class="flex items-center gap-3 group focus:outline-none">
-          <div class="relative w-10 h-10 flex items-center justify-center rounded-xl bg-aegeanDeep/70 border border-aegeanCyan/35 group-hover:border-bioTeal/80 transition-colors">
-            <svg class="w-6 h-6 text-bioTeal" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <!-- AR Corner Reticle -->
-              <path d="M4 9V4H9M23 4H28V9M28 23V28H23M9 28H4V23" stroke="#06B6D4" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
-              <!-- Ionic Column Capital & Flutes -->
-              <path d="M9.5 11H22.5M11.5 11V21.5M16 11V21.5M20.5 11V21.5M9.5 21.5H22.5" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
-              <circle cx="9.5" cy="11" r="1.4" stroke="#2DD4BF" stroke-width="1.2"/>
-              <circle cx="22.5" cy="11" r="1.4" stroke="#2DD4BF" stroke-width="1.2"/>
-              <!-- Acropolis Sunset Gold Spatial Node -->
-              <circle cx="16" cy="7" r="1.5" fill="#F59E0B"/>
+          <div class="flex items-center transition-all duration-300 group-hover:drop-shadow-[0_0_12px_rgba(45,212,191,0.55)]">
+            <img
+              src="HDLogoWhite.png"
+              alt="ARcheos"
+              class="h-8 sm:h-9 w-auto object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <svg class="hidden h-8 sm:h-9 w-auto" viewBox="0 0 330 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ARcheos">
+              <path d="M21 37 C11 37 5 46 5 56.5 C5 67 13 74 22.5 74 C27.5 74 31.5 71.8 33.5 68.5 C28.5 64.5 27.5 58 29.5 51 C31 45.5 28.5 37 21 37 Z" fill="#FFFFFF"/>
+              <rect x="34" y="8" width="23" height="65" rx="11.5" transform="rotate(-18 45.5 40.5)" fill="#FFFFFF"/>
+              <text x="76" y="61" fill="#FFFFFF" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="55" letter-spacing="-0.03em">ARcheos</text>
             </svg>
           </div>
-          <div class="flex flex-col">
-            <span class="font-display text-lg sm:text-xl tracking-[0.16em] text-pearl font-semibold leading-none">
-              AR<span class="text-bioTeal">cheos</span>
-            </span>
-            <span class="font-mono text-[9px] tracking-[0.24em] text-slateSoft uppercase mt-1">by GeoSquad AI</span>
-          </div>
+          <span class="hidden lg:inline-block font-mono text-[9px] tracking-[0.22em] text-slateSoft uppercase border-l border-aegeanCyan/30 pl-3 py-0.5">
+            by GeoSquad AI
+          </span>
         </a>
 
         <!-- Desktop Navigation Links -->
@@ -406,7 +413,7 @@
 
       <div class="relative z-10 max-w-5xl mx-auto text-center">
         <!-- Live AR Telemetry Pill -->
-        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card mb-8">
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card mb-6">
           <span class="relative flex h-2.5 w-2.5">
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-bioTeal opacity-75"></span>
             <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-bioTeal"></span>
@@ -414,6 +421,21 @@
           <span class="font-mono text-[10px] sm:text-xs tracking-[0.18em] text-pearl uppercase">
             ATHENS VPS ACTIVE <span class="text-bioTeal mx-1">•</span> 37.9715° N, 23.7257° E <span class="text-bioTeal mx-1">•</span> <span id="fps-counter">60 FPS</span>
           </span>
+        </div>
+
+        <!-- Subtle Hero Brand Lockup -->
+        <div class="flex justify-center mb-5">
+          <img
+            src="HDLogoWhite.png"
+            alt="ARcheos"
+            class="h-10 sm:h-12 w-auto object-contain opacity-95 drop-shadow-[0_0_24px_rgba(6,182,212,0.35)]"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+          />
+          <svg class="hidden h-10 sm:h-12 w-auto opacity-95 drop-shadow-[0_0_24px_rgba(6,182,212,0.35)]" viewBox="0 0 330 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ARcheos">
+            <path d="M21 37 C11 37 5 46 5 56.5 C5 67 13 74 22.5 74 C27.5 74 31.5 71.8 33.5 68.5 C28.5 64.5 27.5 58 29.5 51 C31 45.5 28.5 37 21 37 Z" fill="#FFFFFF"/>
+            <rect x="34" y="8" width="23" height="65" rx="11.5" transform="rotate(-18 45.5 40.5)" fill="#FFFFFF"/>
+            <text x="76" y="61" fill="#FFFFFF" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="55" letter-spacing="-0.03em">ARcheos</text>
+          </svg>
         </div>
 
         <!-- Dramatic Neo-Classical Headline -->
@@ -785,9 +807,15 @@
             </div>
 
             <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-aegeanDeep border border-aegeanCyan/25">
-              <iframe class="mbr-embedded-video"
-                            src="https://www.youtube.com/embed/RFBFWYo40xE?si=vzuc0ItrHTu6MHzC" width="1280"
-                            height="720" frameborder="1" allowfullscreen></iframe>
+              <iframe
+                class="absolute inset-0 w-full h-full"
+                src="https://www.youtube.com/embed/RFBFWYo40xE"
+                title="ARcheos Application Showcase"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
             </div>
           </div>
         </div>
@@ -888,7 +916,15 @@
                   </svg>
 
                   <div class="relative z-10 flex items-center justify-between font-mono text-[9px]">
-                    <span class="px-2.5 py-1 rounded-full bg-aegeanDeep/80 border border-bioTeal/40 text-bioTeal">AR OVERLAY • 438 BC</span>
+                    <div class="flex items-center gap-1.5 px-2 py-1 rounded-full bg-aegeanDeep/80 border border-bioTeal/40">
+                      <img src="HDLogoWhite.png" alt="ARcheos" class="h-3 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+                      <svg class="hidden h-3 w-auto" viewBox="0 0 330 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M21 37 C11 37 5 46 5 56.5 C5 67 13 74 22.5 74 C27.5 74 31.5 71.8 33.5 68.5 C28.5 64.5 27.5 58 29.5 51 C31 45.5 28.5 37 21 37 Z" fill="#FFFFFF"/>
+                        <rect x="34" y="8" width="23" height="65" rx="11.5" transform="rotate(-18 45.5 40.5)" fill="#FFFFFF"/>
+                        <text x="76" y="61" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="55" letter-spacing="-0.03em">ARcheos</text>
+                      </svg>
+                      <span class="text-bioTeal">• 438 BC</span>
+                    </div>
                     <span class="px-2.5 py-1 rounded-full bg-aegeanDeep/80 border border-acropolisGold/40 text-goldSoft">VPS 99%</span>
                   </div>
 
@@ -902,7 +938,15 @@
                 <!-- SCREEN 1: Philosopher AI Chat -->
                 <div id="phone-screen-1" class="phone-screen absolute inset-0 flex flex-col justify-between p-4 pt-12 transition-opacity duration-500 opacity-0 pointer-events-none bg-gradient-to-b from-aegeanSapphire/80 to-aegeanDeep">
                   <div class="flex items-center justify-between font-mono text-[9px] text-bioTeal">
-                    <span>SOCRATES • AI PERSONA</span>
+                    <div class="flex items-center gap-1.5">
+                      <img src="HDLogoWhite.png" alt="ARcheos" class="h-3 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+                      <svg class="hidden h-3 w-auto" viewBox="0 0 330 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M21 37 C11 37 5 46 5 56.5 C5 67 13 74 22.5 74 C27.5 74 31.5 71.8 33.5 68.5 C28.5 64.5 27.5 58 29.5 51 C31 45.5 28.5 37 21 37 Z" fill="#FFFFFF"/>
+                        <rect x="34" y="8" width="23" height="65" rx="11.5" transform="rotate(-18 45.5 40.5)" fill="#FFFFFF"/>
+                        <text x="76" y="61" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="55" letter-spacing="-0.03em">ARcheos</text>
+                      </svg>
+                      <span>• AI</span>
+                    </div>
                     <span class="text-goldSoft">VOICE ACTIVE</span>
                   </div>
 
@@ -931,7 +975,15 @@
                 <!-- SCREEN 2: Athens Heritage Map -->
                 <div id="phone-screen-2" class="phone-screen absolute inset-0 flex flex-col justify-between p-4 pt-12 transition-opacity duration-500 opacity-0 pointer-events-none bg-aegeanDeep">
                   <div class="flex items-center justify-between font-mono text-[9px] text-bioTeal">
-                    <span>ATHENS HERITAGE MAP</span>
+                    <div class="flex items-center gap-1.5">
+                      <img src="HDLogoWhite.png" alt="ARcheos" class="h-3 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+                      <svg class="hidden h-3 w-auto" viewBox="0 0 330 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M21 37 C11 37 5 46 5 56.5 C5 67 13 74 22.5 74 C27.5 74 31.5 71.8 33.5 68.5 C28.5 64.5 27.5 58 29.5 51 C31 45.5 28.5 37 21 37 Z" fill="#FFFFFF"/>
+                        <rect x="34" y="8" width="23" height="65" rx="11.5" transform="rotate(-18 45.5 40.5)" fill="#FFFFFF"/>
+                        <text x="76" y="61" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="55" letter-spacing="-0.03em">ARcheos</text>
+                      </svg>
+                      <span>• MAP</span>
+                    </div>
                     <span class="text-goldSoft">4 VPS NODES</span>
                   </div>
 
@@ -971,7 +1023,15 @@
                 <!-- SCREEN 3: Artifact Scanner -->
                 <div id="phone-screen-3" class="phone-screen absolute inset-0 flex flex-col justify-between p-4 pt-12 transition-opacity duration-500 opacity-0 pointer-events-none bg-aegeanDeep">
                   <div class="flex items-center justify-between font-mono text-[9px] text-bioTeal">
-                    <span>ARTIFACT SCANNER</span>
+                    <div class="flex items-center gap-1.5">
+                      <img src="HDLogoWhite.png" alt="ARcheos" class="h-3 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+                      <svg class="hidden h-3 w-auto" viewBox="0 0 330 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M21 37 C11 37 5 46 5 56.5 C5 67 13 74 22.5 74 C27.5 74 31.5 71.8 33.5 68.5 C28.5 64.5 27.5 58 29.5 51 C31 45.5 28.5 37 21 37 Z" fill="#FFFFFF"/>
+                        <rect x="34" y="8" width="23" height="65" rx="11.5" transform="rotate(-18 45.5 40.5)" fill="#FFFFFF"/>
+                        <text x="76" y="61" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="55" letter-spacing="-0.03em">ARcheos</text>
+                      </svg>
+                      <span>• SCAN</span>
+                    </div>
                     <span class="text-goldSoft">LIDAR LOCK</span>
                   </div>
 
@@ -1187,9 +1247,19 @@
     <!-- Footer with Back-to-Top Smooth Scroll -->
     <footer class="border-t border-aegeanCyan/20 bg-aegeanDeep/60 backdrop-blur-lg py-10 px-5 sm:px-8">
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-        <div class="font-display text-lg tracking-[0.16em] text-pearl font-semibold">
-          AR<span class="text-bioTeal">cheos</span>
-        </div>
+        <a href="#hero" class="flex items-center group focus:outline-none">
+          <img
+            src="HDLogoWhite.png"
+            alt="ARcheos"
+            class="h-9 sm:h-10 w-auto object-contain transition-all duration-300 group-hover:drop-shadow-[0_0_12px_rgba(45,212,191,0.55)]"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+          />
+          <svg class="hidden h-9 sm:h-10 w-auto transition-all duration-300 group-hover:drop-shadow-[0_0_12px_rgba(45,212,191,0.55)]" viewBox="0 0 330 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ARcheos">
+            <path d="M21 37 C11 37 5 46 5 56.5 C5 67 13 74 22.5 74 C27.5 74 31.5 71.8 33.5 68.5 C28.5 64.5 27.5 58 29.5 51 C31 45.5 28.5 37 21 37 Z" fill="#FFFFFF"/>
+            <rect x="34" y="8" width="23" height="65" rx="11.5" transform="rotate(-18 45.5 40.5)" fill="#FFFFFF"/>
+            <text x="76" y="61" fill="#FFFFFF" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="55" letter-spacing="-0.03em">ARcheos</text>
+          </svg>
+        </a>
 
         <p class="text-xs text-slateSoft text-center">
           © GeoSquad AI. Crafted in Athens, Greece. All rights reserved.
